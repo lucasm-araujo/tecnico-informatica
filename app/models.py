@@ -130,14 +130,14 @@ class Ocorrencia(models.Model):
         verbose_name = "Ocorrencia"
         verbose_name_plural = "Ocorrencias"
 
-class Avalicao(models.Model):
+class Avaliacao(models.Model):
     descricao = models.CharField(max_length=100, verbose_name="Descricao da Avalaicao:")
     curso = models.ForeignKey(Curso, on_delete=models.CASCADE)
     disciplina = models.ForeignKey(Disciplina, on_delete=models.CASCADE)
     def __str__(self):
         return f"{self.descricao}"
     class Meta:
-        verbose_name = "Avalicao"
+        verbose_name = "Avaliacao"
         verbose_name_plural = "Avaliacoes"
 
 class Frequencia(models.Model):

@@ -22,5 +22,20 @@ from app.views import *
 urlpatterns = [
     path('admin/', admin.site.urls),
     path('', TemplateView.as_view(template_name='index.html'),name= "index"),
+    path('pessoa/', PessoaView.as_view(), name='pessoa'),
+    path('cidade/', CidadeView.as_view(), name='cidade'),
+    path('area/', AreaView.as_view(), name='area'),
+    path('turma/', TurmaView.as_view(), name='turma'),
+    path('periodocurso/', PeriodoView.as_view(), name='periodo'),
+    path('ocupacao/', OcupacaoView.as_view(), name='ocupacao'),
+    path('tipoavaliacao/', TipoAvaliacaoView.as_view(), name='tipoavaliacao'),
+    path('instituicao/', InstituicaoView.as_view(), name='instituicao'),
+    path('curso/', CursoView.as_view(), name='curso'),
+    path('disciplina/', DisciplinaView.as_view(), name='disciplina'),
+    path('disciplinacurso/', DisciplinaCursoView.as_view(), name='disciplinacurso'),
+    path('ocorrencia/', OcorrenciaView.as_view(), name='ocorrencia'),
+    path('avaliacao/', AvaliacaoView.as_view(), name='avaliacao'),
+    path('frequencia/', FrequenciaView.as_view(), name='frequencia'),
+    path('matricula/', MatriculaView.as_view(), name='matricula'),
 ]
 
