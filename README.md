@@ -14,4 +14,4 @@ Cada projeto é independente e tem instruções próprias de instalação e exec
 
 ## Jogos
 
-O [catálogo de jogos](jogos/) reúne os guias de execução e controles do Flappy Bird, do Car Game e do Jogo da Forca, além do registro dos três estágios do TypeRush.
+O [catálogo de jogos](jogos/) reúne os guias de execução e controles do Flappy Bird, do Car Game, do Jogo da Forca e da [versão final do TypeRush](jogos/typerush/).
