@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+.env
+.venv/
+venv/
+db_local.sqlite3
+db_local.sqlite3-journal
+staticfiles/

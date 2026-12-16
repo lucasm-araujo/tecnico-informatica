@@ -1,7 +1,7 @@
 from django.contrib import admin
 
-# Register your models here.
-from .models import *
+from .models import Autor, Cidade, Editora, Emprestimo, Genero, Livro, Usuario
+
 admin.site.register(Cidade)
 admin.site.register(Usuario)
 admin.site.register(Editora)

@@ -1,14 +1,15 @@
-from django.shortcuts import render
+"""Visualizações de consulta da loja."""
 
-# Create your views here.
+from django.shortcuts import render
 from django.views import View
 
-from .models import *
+from .models import Produto
+
 
 class IndexView(View):
     def get(self, request):
         produtos = Produto.objects.all()
-        return render(request,'index.html', {'produtos':produtos})
-    
+        return render(request, "index.html", {"produtos": produtos})
+
     def post(self, request):
         pass

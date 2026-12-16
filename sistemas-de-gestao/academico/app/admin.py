@@ -1,7 +1,22 @@
 from django.contrib import admin
-from .models import *
-from django.contrib import admin
-# Register your models here.
+
+from .models import (
+    Area,
+    Avaliacao,
+    Cidade,
+    Curso,
+    Disciplina,
+    DisciplinaCurso,
+    Frequencia,
+    Instituicao,
+    Matricula,
+    Ocorrencia,
+    Ocupacao,
+    Periodocurso,
+    Pessoa,
+    TipoAvaliacao,
+    Turma,
+)
 
 admin.site.register(Cidade)
 admin.site.register(Area)
