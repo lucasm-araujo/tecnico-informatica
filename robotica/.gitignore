@@ -1,0 +1,18 @@
+# Cópias locais do material fora do catálogo
+/.arquivo-local/
+
+# Cache, temporários e saídas de compilação
+Thumbs.db
+desktop.ini
+.DS_Store
+~$*
+.~lock.*#
+*.tmp
+*.bak
+build/
+*.elf
+*.hex
+*.eep
+*.map
+*.o
+*.a
