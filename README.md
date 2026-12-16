@@ -4,7 +4,7 @@ Projetos e atividades desenvolvidos durante o curso Técnico em Informática do 
 
 ## Sistemas de gestão
 
-Cada projeto é independente e tem instruções próprias de instalação e execução local.
+Cada projeto é independente e tem instruções próprias de instalação e execução local. Todos foram desenvolvidos durante a disciplina de PSOO (programação orientada a objetos) conforme treinamentos e modificações próprias. 
 
 | Projeto | Descrição |
 | --- | --- |
@@ -14,7 +14,7 @@ Cada projeto é independente e tem instruções próprias de instalação e exec
 
 ## Jogos
 
-Projetos educacionais do curso Técnico em Informática do IFSULDEMINAS — Campus Muzambinho, desenvolvidos entre 2022 e 2024.
+Jogos desenvolvidos utilizando pygame, também na disciplina de PSOO com intuitos educacionais. Cada projeto é independente e tem instruções próprias de instalação e execução local. Todos foram desenvolvidos durante a disciplina de PSOO (programação orientada a objetos) conforme treinamentos, modificações básicas e alguns de própia autoria. 
 
 | Jogo | Descrição |
 | --- | --- |
