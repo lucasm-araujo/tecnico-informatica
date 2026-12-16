@@ -1,0 +1,31 @@
+# Ambientes virtuais e caches locais
+.venv*/
+venv*/
+env/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+__pycache__/
+*.py[cod]
+
+# Variáveis de ambiente e configurações privadas
+.env
+.env.*
+!.env.example
+local_settings.py
+*.pem
+*.key
+
+# Bancos SQLite locais e arquivos auxiliares
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite-journal
+*.sqlite-wal
+*.sqlite-shm
+*.sqlite3
+*.sqlite3-journal
+*.sqlite3-wal
+*.sqlite3-shm

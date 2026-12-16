@@ -11,3 +11,7 @@ Cada projeto é independente e tem instruções próprias de instalação e exec
 | [Acadêmico](sistemas-de-gestao/academico/) | Consulta e cadastro de informações acadêmicas. |
 | [Biblioteca](sistemas-de-gestao/biblioteca/) | Consulta de acervo, leitores e empréstimos. |
 | [Loja](sistemas-de-gestao/loja/) | Catálogo de produtos e administração de categorias. |
+
+## Jogos
+
+O [catálogo de jogos](jogos/) reúne os guias de execução e controles do Flappy Bird, do Car Game e do Jogo da Forca, além do registro dos três estágios do TypeRush.
