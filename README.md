@@ -26,5 +26,6 @@ Jogos desenvolvidos utilizando pygame, também na disciplina de PSOO com intuito
 
 ## Robótica
 
-O [catálogo de atividades com Arduino](robotica/) reúne fundamentos, sensores, comunicação serial, displays e exercícios práticos, com pinagem e instruções de compilação.
->>>>>>> integracao-robotica
+Projetos desenvolvidos durante a disciplina de Robótica, abrangendo fundamentos de eletrônica, sensores, comunicação serial, displays e atividades práticas com Arduino.
+
+O [catálogo de atividades](robotica/) reúne os códigos-fonte, a descrição dos experimentos, as pinagens e as instruções de compilação.

@@ -1,0 +1,26 @@
+ README.md                                          | Unmerged
+ jogos/README.md                                    | 10 [31m---[m
+ robotica/.gitignore                                | 18 [32m++++++[m
+ robotica/README.md                                 | 27 [32m++++++++[m
+ .../sequenciador-leds/README.md                    | 10 [32m+++[m
+ .../sequenciador-leds/sequenciador-leds.ino        | 73 [32m++++++++++++++++++++++[m
+ .../comunicacao-serial/controle-leds/README.md     | 10 [32m+++[m
+ .../controle-leds/controle-leds.ino                | 32 [32m++++++++++[m
+ .../comunicacao-serial/leitura-ascii/README.md     | 10 [32m+++[m
+ .../leitura-ascii/leitura-ascii.ino                | 20 [32m++++++[m
+ robotica/displays/display-lcd/README.md            | 10 [32m+++[m
+ robotica/displays/display-lcd/display-lcd.ino      | 26 [32m++++++++[m
+ robotica/docs/curadoria.md                         | 37 [32m+++++++++++[m
+ robotica/fundamentos/led-com-botao/README.md       | 17 [32m+++++[m
+ .../fundamentos/led-com-botao/led-com-botao.ino    | 22 [32m+++++++[m
+ robotica/fundamentos/led-pwm/README.md             | 10 [32m+++[m
+ robotica/fundamentos/led-pwm/led-pwm.ino           | 21 [32m+++++++[m
+ robotica/fundamentos/semaforo/README.md            | 10 [32m+++[m
+ robotica/fundamentos/semaforo/semaforo.ino         | 28 [32m+++++++++[m
+ robotica/sensores/alarme-temperatura/README.md     | 10 [32m+++[m
+ .../alarme-temperatura/alarme-temperatura.ino      | 53 [32m++++++++++++++++[m
+ robotica/sensores/potenciometro/README.md          | 10 [32m+++[m
+ robotica/sensores/potenciometro/potenciometro.ino  | 15 [32m+++++[m
+ robotica/sensores/sensor-luminosidade/README.md    | 10 [32m+++[m
+ .../sensor-luminosidade/sensor-luminosidade.ino    | 29 [32m+++++++++[m
+ 24 files changed, 508 insertions(+), 10 deletions(-)
