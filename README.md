@@ -12,7 +12,7 @@ Cada projeto é independente e tem instruções próprias de instalação e exec
 | [Biblioteca](sistemas-de-gestao/biblioteca/) | Consulta de acervo, leitores e empréstimos. |
 | [Loja](sistemas-de-gestao/loja/) | Catálogo de produtos e administração de categorias. |
 
-# Jogos
+## Jogos
 
 Projetos educacionais do curso Técnico em Informática do IFSULDEMINAS — Campus Muzambinho, desenvolvidos entre 2022 e 2024.
 
