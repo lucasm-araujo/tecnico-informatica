@@ -1,15 +1,53 @@
 # Sistema de loja
 
+Catálogo de produtos com cadastro e manutenção pelo painel administrativo do Django. Projeto educacional desenvolvido durante o curso Técnico em Informática do IFSULDEMINAS — Campus Muzambinho, entre 2022 e 2024.
+
+## Funcionalidades
+
+- Consulta do catálogo com nome, fabricante, preço e categoria.
+- Gerenciamento de produtos e categorias pelo painel administrativo.
+- Campo opcional de imagem no cadastro de produtos.
+
+## Tecnologias
+
+Python, Django 5.2 LTS, SQLite, templates HTML do Django e Bootstrap 5.3.0. Pillow é necessário para o campo de imagem do produto.
+
 ## Execução local
+
+Use Python 3.11 (versão usada na validação), `pip`, `venv` e um navegador. A instalação das dependências e o carregamento do Bootstrap pela CDN precisam de acesso à internet.
+
+Na pasta deste projeto, execute no PowerShell:
 
 ```powershell
 python -m venv .venv
-.venv\Scripts\Activate.ps1
-python -m pip install -r requirements.txt
-$env:DJANGO_SECRET_KEY = "uma-chave-local-segura"
-python manage.py migrate
-python manage.py runserver
+.\.venv\Scripts\python.exe -m pip install -r requirements.txt
+$env:DJANGO_SECRET_KEY = .\.venv\Scripts\python.exe -c "from django.core.management.utils import get_random_secret_key; print(get_random_secret_key())"
+.\.venv\Scripts\python.exe manage.py migrate
+.\.venv\Scripts\python.exe manage.py runserver
 ```
 
-As variáveis opcionais `DJANGO_DEBUG` e `DJANGO_ALLOWED_HOSTS` estão documentadas
-em `.env.example`. O banco local `db_local.sqlite3` não deve ser versionado.
+No Linux ou macOS, use `.venv/bin/python` como executável do ambiente e defina a chave com `export DJANGO_SECRET_KEY="$(.venv/bin/python -c 'from django.core.management.utils import get_random_secret_key; print(get_random_secret_key())')"`.
+
+Abra [http://127.0.0.1:8000/](http://127.0.0.1:8000/). Para acessar [/admin/](http://127.0.0.1:8000/admin/), execute `manage.py createsuperuser` com o Python do ambiente em um terminal configurado e use a conta criada.
+
+### Variáveis de ambiente
+
+O [arquivo de exemplo](.env.example) é uma referência. O projeto lê as variáveis do terminal e não carrega arquivos `.env` automaticamente.
+
+| Variável | Uso |
+| --- | --- |
+| `DJANGO_SECRET_KEY` | Obrigatória. Gere uma chave local e mantenha seu valor em sigilo. |
+| `DJANGO_DEBUG` | Opcional. O padrão é `True`, adequado à execução local. |
+| `DJANGO_ALLOWED_HOSTS` | Opcional. Lista de hosts separada por vírgulas. Com o modo de depuração ativo e a lista vazia, o Django permite os hosts locais padrão. |
+
+### Banco de dados
+
+O comando `migrate` aplica as migrações ao arquivo SQLite `db_local.sqlite3`, criado na pasta do projeto se ainda não existir. Use o painel administrativo para inserir dados fictícios. O arquivo local fica fora do controle de versão.
+
+## Capturas de tela
+
+Interfaces executadas localmente com dados fictícios.
+
+![Catálogo com produtos fictícios](docs/screenshots/catalogo.png)
+
+![Listagem de produtos no painel administrativo do Django](docs/screenshots/admin-produtos.png)

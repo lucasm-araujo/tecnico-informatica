@@ -62,6 +62,8 @@ db.sqlite3
 db.sqlite3-journal
 db_local.sqlite3
 db_local.sqlite3-journal
+db_local.sqlite3-wal
+db_local.sqlite3-shm
 staticfiles/
 
 # Flask stuff:
