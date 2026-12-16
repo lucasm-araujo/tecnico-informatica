@@ -14,7 +14,6 @@ Cada projeto é independente e tem instruções próprias de instalação e exec
 
 ## Jogos
 
-<<<<<<< HEAD
 Jogos desenvolvidos utilizando pygame, também na disciplina de PSOO com intuitos educacionais. Cada projeto é independente e tem instruções próprias de instalação e execução local. Todos foram desenvolvidos durante a disciplina de PSOO (programação orientada a objetos) conforme treinamentos, modificações básicas e alguns de própia autoria. 
 
 | Jogo | Descrição |
@@ -23,8 +22,7 @@ Jogos desenvolvidos utilizando pygame, também na disciplina de PSOO com intuito
 | [Car Game](car-game/) | Dirija pela pista e evite cones e calçadas. |
 | [Jogo da Forca](jogo-da-forca/) | Descubra uma palavra por letras ou chute a palavra inteira. |
 | [TypeRush](typerush/) | Digite palavras em inglês para avançar por três fases e registrar sua pontuação no ranking local. |
-=======
-O [catálogo de jogos](jogos/) reúne os guias de execução e controles do Flappy Bird, do Car Game, do Jogo da Forca e da [versão final do TypeRush](jogos/typerush/).
+
 
 ## Robótica
 
