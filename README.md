@@ -12,6 +12,13 @@ Cada projeto é independente e tem instruções próprias de instalação e exec
 | [Biblioteca](sistemas-de-gestao/biblioteca/) | Consulta de acervo, leitores e empréstimos. |
 | [Loja](sistemas-de-gestao/loja/) | Catálogo de produtos e administração de categorias. |
 
-## Jogos
+# Jogos
 
-O [catálogo de jogos](jogos/) reúne os guias de execução e controles do Flappy Bird, do Car Game, do Jogo da Forca e da [versão final do TypeRush](jogos/typerush/).
+Projetos educacionais do curso Técnico em Informática do IFSULDEMINAS — Campus Muzambinho, desenvolvidos entre 2022 e 2024.
+
+| Jogo | Descrição |
+| --- | --- |
+| [Flappy Bird](flappy-bird/) | Controle a altura do pássaro e desvie dos canos. |
+| [Car Game](car-game/) | Dirija pela pista e evite cones e calçadas. |
+| [Jogo da Forca](jogo-da-forca/) | Descubra uma palavra por letras ou chute a palavra inteira. |
+| [TypeRush](typerush/) | Digite palavras em inglês para avançar por três fases e registrar sua pontuação no ranking local. |
