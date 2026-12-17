@@ -1,0 +1,263 @@
+/* Carrossel tridimensional criado somente com CSS. */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-align: center;
+   
+}
+header{
+    grid-area: cabecalho;
+    background-image: url('../img/city66.png');
+  
+}
+main{
+    grid-area: conteudo;
+    background-color: white;
+}
+footer{
+    grid-area: rodape;
+   background-color:  rgb(58, 58, 197);
+}
+body{
+    display: grid;
+    min-height: 100vh;
+    grid-template-columns: 1fr;
+    grid-template-rows: 20vh 105vh 60px;
+    grid-template-areas: 
+        'cabecalho cabecalho'
+        'conteudo conteudo'
+        'rodape rodape';
+}
+.text{
+    font-size: 2vw;
+  text-align: center;
+    color: white;
+    text-align: center;
+    background-color: rgb(58, 58, 197);
+
+}
+
+#sudeste{
+    position: absolute;
+    top: 50px;
+    left: 25px;
+    font-size: 3vw;
+    color: white;
+}
+
+.menu ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+ .cabeca {
+    color: white;
+    font-size: 1.8vw;
+    padding: 7px;
+}
+a{
+    text-decoration: none;
+    color: white;
+}
+.cabecalho{
+    display: flex;
+   
+}
+.menu a:hover {
+    background-color:  rgb(58, 58, 197);
+    color: white;
+}
+ .menu{
+    position: absolute;
+    top: 7vh;
+    left: 890px;
+} 
+
+.menu li{
+    margin: 0px 10px;
+}
+.menu ul{
+    display: flex;
+}
+.cont{
+    color: white;
+}
+.conteudo{
+    color: black;
+    max-width: 1200px;
+    text-align: center;
+    margin: 4vh 5vh 5vh 5vh;
+    font-size: 18px;
+
+}
+.container{
+    width: 320px;
+    margin:5vh 40vh 7vh 52vh ;
+    perspective: 2000px;
+}
+.carrossel{
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    transform-style: preserve-3d;
+    animation: rotate360 60s infinite forwards linear;
+}
+.image{
+      position: absolute;
+      width: 300px;
+      height: 187px;
+      top: 20px;
+      left: 10px;
+      right: 10px;
+      background-size: cover;
+      box-shadow: inset 0 0 0 2000px rgba(0, 0, 0, 0.01);  
+      display: flex;
+}
+
+@keyframes rotate360{
+    from{
+        transform: rotateY(0deg);
+    }
+    to{
+        transform: rotateY(-360deg);
+    }
+}
+
+.image:nth-child(1){
+    background-image: url('../img/spim.png');
+    transform: rotateY(0deg) translateZ(430px);
+}
+.image:nth-child(2){
+    background-image: url('../img/rji.png');
+    transform: rotateY(40deg) translateZ(430px);
+}
+.image:nth-child(3){
+    background-image: url('../img/mgim.png');
+    transform: rotateY(80deg) translateZ(430px);
+}
+.image:nth-child(4){
+    background-image: url('../img/spin2.png');
+    transform: rotateY(120deg) translateZ(430px);
+}
+.image:nth-child(5){
+    background-image: url('../img/rjim2.png');
+    transform: rotateY(160deg) translateZ(430px);
+}
+.image:nth-child(6){
+    background-image: url('../img/espin.png');
+    transform: rotateY(200deg) translateZ(430px);
+}
+.image:nth-child(7){
+    background-image: url('../img/susin.png');
+    transform: rotateY(240deg) translateZ(430px);
+}
+.image:nth-child(8){
+    background-image: url('../img/ibim.png');
+    transform: rotateY(280deg) translateZ(430px);
+}
+.image:nth-child(9){
+    background-image: url('../img/mg.png');
+    transform: rotateY(320deg) translateZ(430px);
+}
+.rodape{
+    display: flex;
+    justify-content: center;
+ }
+ .icon{
+    display: flex;
+    justify-content: space-around;
+    position: absolute;
+    top: 750px;
+    left: 140px;
+    font-size: 2.5vh;
+}
+
+.barra {
+    width: 8px;
+    height: 200px;
+    background: rgb(58, 58, 197);
+    border-radius: 50px;
+}
+#legenda{
+    font-family: "Century Gothic", sans-serif;
+    color: rgb(58, 58, 197);
+    position: absolute;
+    top: 90px;
+    left: 105px;
+}
+.pacotes1{
+    padding: 0px 90px 0px 120px;
+}
+#legenda2{
+    font-family: "Century Gothic", sans-serif;
+    color: rgb(58, 58, 197);
+    position: absolute;
+    top: 90px;
+    left: 380px;
+}
+#legenda3{
+    font-family: "Century Gothic", sans-serif;
+    color: rgb(58, 58, 197);
+    position: absolute;
+    top: 90px;
+    left: 670px;
+}
+#bot1{
+    border-radius: 70px;
+    padding: 10px 25px;
+    box-shadow: 5px 5px 5px black ;
+    background-color:  rgb(58, 58, 197);
+    font-size: 1.1em;
+    position: absolute;
+    left: 90px;
+    top: 150px;
+}
+#bot2{
+    border-radius: 70px;
+    padding: 10px 25px;
+    box-shadow: 5px 5px 5px black ;
+    background-color: rgb(58, 58, 197);
+    font-size: 1.1em;
+    position: absolute;
+    left: 380px;
+    top: 150px;
+}
+#bot3{
+    border-radius: 70px;
+    padding: 10px 25px;
+    box-shadow: 5px 5px 5px black ;
+    background-color:  rgb(58, 58, 197);
+    font-size: 1.1em;
+    position: absolute;
+    left: 670px;
+    top: 150px;
+
+} 
+#escolta{
+    position: fixed;
+    height: 70px;
+    bottom: 30px;
+    right: 0px;
+    background-color: lightgray;
+    border-radius: 70px;
+}
+.assis{
+    display: none;
+    text-align: right;
+    padding: 5px;
+    border-radius: 10px;
+    position: fixed;
+    height: 25px;
+    bottom: 100px;
+    right: 0px;
+    background-color: lightgray;
+   
+}
+.conversa:hover .assis{
+    display: block;
+
+}
+.li{
+    color: white;
+}
