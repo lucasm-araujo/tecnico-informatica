@@ -12,6 +12,7 @@ env/
 .env
 .env.*
 !.env.example
+/tecnologias-web/cadastro-clientes-produtos/config.local.php
 
 # Bancos de dados locais
 *.sqlite

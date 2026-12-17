@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulário de inscrição</title>
+    <link rel="stylesheet" href="estilos.css">
+  </head>
+  <body>
+    <main>
+      <h1>Formulário de inscrição</h1>
+      <!-- Atividade visual: o formulário não envia nem armazena dados. -->
+      <form>
+        <label for="nome">Nome:</label>
+        <input id="nome" name="nome" type="text">
+
+        <label for="cpf">CPF:</label>
+        <input id="cpf" name="cpf" type="text" inputmode="numeric">
+
+        <label for="idade">Idade:</label>
+        <input id="idade" name="idade" type="number" min="0">
+
+        <label for="cidade">Cidade:</label>
+        <input id="cidade" name="cidade" type="text">
+
+        <label for="telefone">Telefone:</label>
+        <input id="telefone" name="telefone" type="tel">
+
+        <button type="button">Enviar</button>
+      </form>
+    </main>
+  </body>
+</html>
