@@ -1,3 +1,4 @@
+/* Carrossel tridimensional criado somente com CSS. */
 *{
     margin: 0;
     padding: 0;
@@ -21,7 +22,7 @@ footer{
 body{
     display: grid;
     min-height: 100vh;
-    grid-template-columns: 1;
+    grid-template-columns: 1fr;
     grid-template-rows: 20vh 105vh 60px;
     grid-template-areas: 
         'cabecalho cabecalho'
@@ -179,7 +180,7 @@ a{
     border-radius: 50px;
 }
 #legenda{
-    font-family: Century Gothic;
+    font-family: "Century Gothic", sans-serif;
     color: rgb(58, 58, 197);
     position: absolute;
     top: 90px;
@@ -189,14 +190,14 @@ a{
     padding: 0px 90px 0px 120px;
 }
 #legenda2{
-    font-family:Century Gothic;
+    font-family: "Century Gothic", sans-serif;
     color: rgb(58, 58, 197);
     position: absolute;
     top: 90px;
     left: 380px;
 }
 #legenda3{
-    font-family:Century Gothic;
+    font-family: "Century Gothic", sans-serif;
     color: rgb(58, 58, 197);
     position: absolute;
     top: 90px;

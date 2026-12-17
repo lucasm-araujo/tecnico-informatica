@@ -32,6 +32,6 @@ O [catálogo de atividades](robotica/) reúne os códigos-fonte, a descrição d
 
 ## Tecnologias Web
 
-Atividades de HTML, CSS, JavaScript, JSON e PHP desenvolvidas durante o curso, incluindo exercícios introdutórios e um cadastro didático com banco de dados local.
+Projetos de HTML, CSS, JavaScript, JSON e PHP desenvolvidos durante o curso, incluindo o site acadêmico L&amp;I Turismos, exercícios introdutórios e um cadastro didático com banco de dados local.
 
 Consulte o [catálogo de Tecnologias Web](tecnologias-web/) para conhecer os projetos, os requisitos de execução e a compatibilidade com GitHub Pages.

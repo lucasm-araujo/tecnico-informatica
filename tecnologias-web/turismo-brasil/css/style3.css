@@ -1,3 +1,4 @@
+/* Página institucional e créditos dos autores. */
 *{
     padding: 0;
     margin: 0;
@@ -69,7 +70,7 @@ body{
     box-shadow: 5px 5px 5px black ;
 }
 .cabecalho .botao:active{
-    box-shadow: none
+    box-shadow: none;
 }
 .destaque {
     background-color: rgba(126, 62, 3, 0.781);

@@ -1,3 +1,4 @@
+/* Cartões das regiões e cores do projeto original. */
 *{
     padding: 0;
     margin: 0;
@@ -69,7 +70,7 @@ body{
     box-shadow: 5px 5px 5px black ;
 }
 .cabecalho .botao:active{
-    box-shadow: none
+    box-shadow: none;
 }
 .destaque {
     background-color:  #f7b759;
@@ -155,9 +156,9 @@ body{
     display: flex;
     justify-content: center;
     margin: 25px;
-    font-family: Century Gothic;
+    font-family: "Century Gothic", sans-serif;
     color: #b96f00;
-    font-style: bold;
+    font-weight: bold;
 }
 
 #card1{

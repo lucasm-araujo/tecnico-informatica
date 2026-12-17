@@ -1,3 +1,4 @@
+/* Layout original da página inicial, mantido sem framework. */
 *{
     padding: 0;
     margin: 0;
@@ -68,7 +69,7 @@ body{
     box-shadow: 5px 5px 5px black ;
 }
 .cabecalho .botao:active{
-    box-shadow: none
+    box-shadow: none;
 }
 .destaque {
     background-color:  #00bfff;
@@ -165,14 +166,14 @@ body{
     position: absolute;
     left: 510px;
     top: 1450px;
-    font-family: Century Gothic;
+    font-family: "Century Gothic", sans-serif;
     color: #0b5ba5;
 }
 #legenda3{
     position: absolute;
     right: 270px;
     top: 1450px;
-    font-family: Century Gothic;
+    font-family: "Century Gothic", sans-serif;
     color: #0b5ba5;
 }
 #bot1{

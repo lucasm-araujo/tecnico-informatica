@@ -1,120 +1,81 @@
-<!DOCTYPE html>
-<html lang="pt-br">
-<head>
+<!doctype html>
+<html lang="pt-BR">
+  <head>
     <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="css/style.css">
-    <link rel="shortcut icon" href="img/brasil.ico" type="image/x-icon">
-    <title>Turismo no Brasil</title>
-</head>
-<body>
+    <link rel="icon" href="img/brasil.ico">
+    <title>L&amp;I Turismos — Turismo no Brasil</title>
+  </head>
+  <body>
     <header class="cabecalho">
-        <div class="titulo">
-            L & I Turismos
-        </div>
-        <nav class="menu">
-            <ul>
-                <li>
-                    <a class="cabeca" href="index.html">Início</a>
-                </li>
-                <li>
-                    <div class="item">
-                    <a  class="cabeca" href="pacotes.html">Pacotes</a>
-                    </div>
-                </li>
-                <li>
-                    <a class="cabeca" href="sobre.html">Sobre</a>
-                </li>
-                <li>
-                    <a class="cabeca" href="contato.html">Contato</a>
-                </li>
-            </ul>
-        </nav>
-
-        <aside class="autenticacao">
-            <a  class="cabeca" href="registrar.html">Login</a>
-            <a  class="botao destaque" id ="botao" href="registrar.html">Registrar</a>
-        </aside>
-
-        
+      <div class="titulo">L &amp; I Turismos</div>
+      <nav class="menu" aria-label="Navegação principal">
+        <ul>
+          <li><a class="cabeca" href="index.html">Início</a></li>
+          <li><a class="cabeca" href="pacotes.html">Pacotes</a></li>
+          <li><a class="cabeca" href="sobre.html">Sobre</a></li>
+          <li><a class="cabeca" href="contato.html">Contato</a></li>
+        </ul>
+      </nav>
+      <!-- Elementos apenas visuais no original; não há sistema de autenticação. -->
+      <aside class="autenticacao" aria-label="Autenticação indisponível">
+        <span class="cabeca">Login</span>
+        <span class="botao destaque" id="botao">Registrar</span>
+      </aside>
     </header>
-    <main>
-        <figure>
-        <img src="https://viajepelobrasil.org/wp-content/uploads/2021/10/259_Banner-de-beneficios-para-site-.png" alt="O que você ganha se cadastrando no site" >
-        </figure>
-        <div class="ipanem">
-            <div class="bras">Brasil</div>
-        <div class="ipa">
-            <b>O Viaje pelo Brasil</b><br>
-            O Brasil, um vasto país sul-americano, estende-se da Bacia Amazônica, no norte, até os vinhedos e as gigantescas Cataratas do Iguaçu, no sul. O Rio de Janeiro, simbolizado pela sua estátua de 38 metros de altura do Cristo Redentor, situada no topo do Corcovado, é famoso pelas movimentadas praias de Copacabana e Ipanema, bem como pelo imenso e animado Carnaval, com desfiles de carros alegóricos, fantasias extravagantes e samba. 
-            <br>
-            <br><b>Chegamos para trazer desenvolvimento para empreendedores do turismo de todo o país. Por meio da nossa plataforma, você poderá gerar reconhecimento para atrativos turísticos e para o seu estabelecimento.</b>
-        </div>
-      
-    </div>
-    <div class="conversa">
-    <a href=""><img id="escolta" src="img/escolta.png" alt="Assistente de ajuda Angela"></a>
-    <div class="assis"> Olá! Sou a Angela.Como posso ajudar?</div>
-    </div>
 
-    <div class="icon">
-        <hr class="barra">
-        <figure>
-        <img src="img/mala.png" alt="Icone de mala" width="75px" >
-        </figure>
-        <div id="legenda">Encontrar uma
-            <br><b>Empresa ou Profissional</b>
+    <main>
+      <section class="ipanem">
+        <div class="bras">Brasil</div>
+        <div class="ipa">
+          <strong>O Viaje pelo Brasil</strong><br>
+          O Brasil é um vasto país sul-americano que se estende da Bacia Amazônica,
+          no norte, até os vinhedos e as Cataratas do Iguaçu, no sul. O Rio de
+          Janeiro é conhecido pelo Cristo Redentor, pelas praias e pelo Carnaval.
+          <br><br>
+          <strong>
+            Chegamos para trazer desenvolvimento para empreendedores do turismo de
+            todo o país e gerar reconhecimento para atrativos turísticos.
+          </strong>
         </div>
-        <aside class="encontrar" id="bot1">
-            <a href="sobre.html">Encontrar</a>
-        </aside>
+      </section>
+
+      <div class="conversa">
+        <img id="escolta" src="img/escolta.png" alt="Assistente virtual Angela">
+        <div class="assis">Olá! Sou a Angela. Como posso ajudar?</div>
+      </div>
+
+      <section class="icon" aria-label="Opções de turismo">
         <hr class="barra">
-        <figure>
-        <img src="img/brasil.png" alt="Icone do formato do Brasil" width="75px" height="75px">
-        </figure>
-        <div class="encontrar" id="legenda2">Encontrar um
-            <br><b>Destino e seus roteiros</b>
-            <aside id="bot2">
-                <a href="pacotes.html">Encontrar</a>
-            </aside>
+        <figure><img src="img/mala.png" alt="Ícone de mala" width="75"></figure>
+        <div id="legenda">Encontrar uma<br><strong>empresa ou profissional</strong></div>
+        <aside class="encontrar" id="bot1"><a href="sobre.html">Encontrar</a></aside>
+        <hr class="barra">
+        <figure><img src="img/brasil.png" alt="Ícone do mapa do Brasil" width="75" height="75"></figure>
+        <div class="encontrar" id="legenda2">
+          Encontrar um<br><strong>destino e seus roteiros</strong>
+          <aside id="bot2"><a href="pacotes.html">Encontrar</a></aside>
         </div>
         <hr class="barra">
-        <figure>
-        <img src="img/onibus.png" alt="Desenho de um onibus de frente" width="75px" height="75px">
-        </figure>
-        <div class="encontrar" id="legenda3">Encontrar
-            <br><b>Transportadoras</b>
-            
-        </div>
-        <aside id="bot3">
-            <a href="https://www.booking.com/index.pt-br.html?label=holidays-portuguese-pt-row-4SLxsdgg2DWpNTzDr4JHoAS411308430417%3Apl%3Ata%3Ap1%3Ap2%3Aac%3Aap%3Aneg%3Afi%3Atikwd-1404773196%3Alp9047774%3Ali%3Adec%3Adm%3Appccp%3DUmFuZG9tSVYkc2RlIyh9YcsZ-Id2vkzIfTmYhvC5HOg;ws=;aid=309654;gclid=Cj0KCQiAsdKbBhDHARIsANJ6-jdQON2twCdcrRUiJtQ4vZM2lxOgPSpq_wv2Cl51mV2TAcChQDPQmnUaAndtEALw_wcB">Encontrar</a>
-        </aside>
+        <figure><img src="img/onibus.png" alt="Desenho de um ônibus" width="75" height="75"></figure>
+        <div class="encontrar" id="legenda3">Encontrar<br><strong>transportadoras</strong></div>
+        <aside id="bot3"><a href="https://www.booking.com/" rel="noopener noreferrer">Encontrar</a></aside>
         <hr class="barra">
-    </div>
-    
+      </section>
     </main>
+
     <footer>
-        <hr>
-        <div class="rodape">
-           <a href="https://www.facebook.com/campaign/landing.php?&campaign_id=1661784632&extra_1=s%7Cc%7C320269324047%7Ce%7Cfacebook%7C&placement=&creative=320269324047&keyword=facebook&partner_id=googlesem&extra_2=campaignid%3D1661784632%26adgroupid%3D63686352403%26matchtype%3De%26network%3Dg%26source%3Dnotmobile%26search_or_content%3Ds%26device%3Dc%26devicemodel%3D%26adposition%3D%26target%3D%26targetid%3Dkwd-541132862%26loc_physical_ms%3D9047774%26loc_interest_ms%3D%26feeditemid%3D%26param1%3D%26param2%3D&gclid=Cj0KCQiAsdKbBhDHARIsANJ6-jcrynf4B3pEkNmUqPrYf5OIoIkVlcBJmnmwhk13YYBl5Z8h-yRUAC8aAgnwEALw_wcB">
-            <figure><img src="img/facebook.png" alt="Icone do Facebook"></figure>
-            </a>
-           <a href="https://instagram.com/mendes_araujo19?igshid=ZmRlMzRkMDU=">
-            <figure><img src="img/instagram.png" alt="Icone do Instagram"></figure>
-            </a>
-           <a href="contato.html">
-               <figure><img src="img/carta.png" alt="Icone de carta/Gmail"></figure>
-            </a>
-           <a href="https://br.linkedin.com/?src=go-pa&trk=sem-ga_campid=12619604099_asid=122510712920_crid=509739556235_kw=linked_d=c_tid=kwd-103941963_n=g_mt=e_geo=9047774_slid=&mcid=6821526239111716925&cid=&gclid=Cj0KCQiAsdKbBhDHARIsANJ6-jcCXjdoD6x7iUdNEQ7s-WIb-KQ52qv_pAl-l5rQCUgxmpR_bf4LQEgaAvRUEALw_wcB&gclsrc=aw.ds">
-            <figure><img src="img/linkedin.png" alt="Icone do Linkedin"></figure>
-            </a>
-           <a href="https://twitter.com/login?lang=pt">
-            <figure><img src="img/twitter.png" alt="Icone do Twitter"></figure>
-        </a>
-        </div>
-        <hr>
-        <div class="li"><i><b>L&I Turismos<br>A vida é curta e o Brasil é grande.Viaje Conosco</b></i></div>
+      <hr>
+      <div class="rodape">
+        <a href="https://www.facebook.com/" rel="noopener noreferrer"><img src="img/facebook.png" alt="Facebook"></a>
+        <a href="https://www.instagram.com/" rel="noopener noreferrer"><img src="img/instagram.png" alt="Instagram"></a>
+        <a href="contato.html"><img src="img/carta.png" alt="Contato"></a>
+        <a href="https://www.linkedin.com/" rel="noopener noreferrer"><img src="img/linkedin.png" alt="LinkedIn"></a>
+        <a href="https://x.com/" rel="noopener noreferrer"><img src="img/twitter.png" alt="X"></a>
+      </div>
+      <hr>
+      <div class="li"><em><strong>L&amp;I Turismos<br>A vida é curta e o Brasil é grande. Viaje conosco.</strong></em></div>
     </footer>
-</body>
+  </body>
 </html>
