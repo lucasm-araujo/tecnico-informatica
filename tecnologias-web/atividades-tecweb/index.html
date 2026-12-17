@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            /* display: flex;
+            justify-content: center; */
+           /* animation-name: colore; */
+            animation-duration: 2s;
+            animation-iteration-count: infinite;
+        }
+        .container{
+            margin-top: 100px;
+            background-color: red;
+            height: 500px;
+            width: 500px;
+            transition: 0.5s ease-in-out;
+             animation-name: roda; 
+            animation-duration: 10s;
+            animation-iteration-count: infinite;
+        }
+        .container:hover{
+            transform:rotate(360deg) ;
+            background-color: aqua;
+            border-radius: 50%;
+
+        }
+        @keyframes colore {
+            0%{background-color: rgb(119, 240, 240);}
+            25%{background-color: rgb(252, 155, 138);}
+            50%{background-color: rgb(189, 142, 233);}
+            75%{background-color: rgb(241, 241, 135);}
+            100%{background-color: rgb(119, 240, 240);;}
+        }
+        @keyframes roda{
+              0%{transform: translateX(0) translateY(0);}
+              25%{transform: translateX(60vh) translateY(100vh);}
+              50%{transform: translateX(120vh);}
+              75%{transform: translateX(180vh);}
+              100%{transform: translateX(0) rotate(360deg);}
+        }
+        @keyframes 
+    </style>
+</head>
+<body>
+    <div class="container">
+    </div>
+</body>
+</html>
