@@ -1,0 +1,156 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+header{
+    grid-area: cabecalho;
+}
+main{
+    grid-area: conteudo;
+}
+footer{
+    grid-area: rodape;
+}
+body{
+    display: grid;
+    min-height: 100vh;
+    grid-template-columns: 300px 1fr ;
+    grid-template-rows: 256px  1fr 76px;
+
+    grid-template-areas: 
+        'cabecalho cabecalho'
+        'conteudo conteudo'
+        'rodape rodape';
+}
+.cabecalho{
+   height: 100%;
+   background-image: url('../img/desin.png');
+   display: flex;
+   align-items: center;
+    justify-content: space-between;
+
+}
+
+.menu ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.cabecalho .cabeca {
+    text-decoration: none;
+    color: white;
+    font-size: 3vh;
+    padding: 10px 15px;
+}
+
+.menu a:hover {
+    background-color:rgba(126, 62, 3, 0.781);
+    color: white;
+}
+.menu{
+    flex-grow: 10;
+    
+}
+.menu ul{
+    display: flex;
+    justify-content: center;
+    
+}
+.menu li{
+    margin: 0px 10px;
+}
+
+.cabecalho .botao {
+    border-radius: 100px;
+    padding: 10px 25px;
+    margin-right: 50px;
+    box-shadow: 5px 5px 5px black ;
+}
+.cabecalho .botao:active{
+    box-shadow: none
+}
+.destaque {
+    background-color: rgba(126, 62, 3, 0.781);
+    color: black;
+}
+.titulo{
+    color: #fff;
+    font-size: 25px;
+    margin: 25px 25px 30px 40px;
+}
+#botao{
+    text-decoration: none;
+    color: white;
+    font-size: 1.3em;
+    padding: 10px 15px;
+}
+.rodape{
+    display: flex;
+   justify-content: center;
+ }
+ .li{
+     display: flex;
+   justify-content: center;
+   text-align: center;
+     background-color:rgba(126, 62, 3, 0.781);
+ }
+ .we{
+     display: flex;
+     align-items: center;
+     justify-content: space-around;
+     text-align: center;
+ }
+ .lu{
+     max-width: 400px;
+    
+ }
+ .iz{
+     max-width:400px;
+
+    
+ }.we img{
+    border-radius: 100px;
+    margin: 10px;
+    border: rgba(126, 62, 3, 0.781) solid 4px;
+ }
+ .barra {
+    width: 8px;
+   height: 390px;
+    background: rgba(126, 62, 3, 0.781);
+    border-radius: 50px;
+}
+#escolta{
+    position: fixed;
+    height: 70px;
+    bottom: 30px;
+    right: 0px;
+    background-color: lightgray;
+    border-radius: 70px;
+}
+ .assis{
+    display: none;
+    text-align: right;
+    padding: 5px;
+    border-radius: 10px;
+    position: fixed;
+    height: 25px;
+    bottom: 100px;
+    right: 0px;
+    background-color: lightgray;
+   
+}
+.conversa:hover .assis{
+    display: block;
+
+}
+.lit{
+    margin: 60px 0px 20px 180px;
+    max-width: 900px;
+    text-align: center;
+    
+}
+#ttt{
+    font-size: 4vh;
+}

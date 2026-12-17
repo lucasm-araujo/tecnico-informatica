@@ -1,0 +1,186 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+header{
+    grid-area: cabecalho;
+}
+main{
+    grid-area: conteudo;
+}
+footer{
+    grid-area: rodape;
+}
+body{
+    display: grid;
+    min-height: 100vh;
+    grid-template-columns: 300px 1fr ;
+    grid-template-rows: 256px  580px 50px;
+
+    grid-template-areas: 
+        'cabecalho cabecalho'
+        'conteudo conteudo'
+        'rodape rodape';
+}
+.cabecalho{
+   height: 100%;
+   background-image: url('../img/fundo3.png');
+   display: flex;
+   align-items: center;
+    justify-content: space-between;
+
+}
+
+.menu ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.cabecalho .cabeca {
+    text-decoration: none;
+    color: white;
+    font-size: 1.3em;
+    padding: 10px 15px;
+}
+
+.menu a:hover {
+    background-color:#f7b759;
+    color: white;
+}
+.menu{
+    flex-grow: 10;
+    
+}
+.menu ul{
+    display: flex;
+    justify-content: center;
+    
+}
+.menu li{
+    margin: 0px 10px;
+}
+
+.cabecalho .botao {
+    border-radius: 100px;
+    padding: 10px 25px;
+    margin-right: 50px;
+    box-shadow: 5px 5px 5px black ;
+}
+.cabecalho .botao:active{
+    box-shadow: none
+}
+.destaque {
+    background-color:  #f7b759;
+    color: black;
+}
+
+#botao{
+    text-decoration: none;
+    color: black;
+    font-size: 1.3em;
+    padding: 10px 15px;
+}
+.titulo{
+    color: #fff;
+    font-size: 25px;
+    margin: 25px 25px 30px 40px;
+}
+
+.container{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 2%;
+}
+.card{
+    padding: 30px;
+    margin: 2%;
+    width: 200px;
+    height: 300px;
+    box-shadow: 0 2px 3px 0px rgba(0, 0, 0, 0.25);
+    border-radius: 3px;
+    transition: .2s all;
+    cursor: pointer;
+}
+.container:hover .card{
+    filter: blur(3px);
+    opacity: .5;
+    transform: scale(.98);
+    box-shadow: none;
+}
+.container:hover .card:hover {
+    transform: scale(1);
+    filter: blur(0px);
+    opacity: 1;
+    box-shadow: 0 8px 20px 0px rgba(0, 0,0, 0.125);
+    background: rgb(68, 118, 226);
+    color: black;
+} 
+.rodape{
+    display: flex;
+    justify-content: center;
+ }
+ .li{
+    text-align: center;
+    background-color: #f7b759;
+ }
+ #escolta{
+    position: fixed;
+    height: 70px;
+    bottom: 30px;
+    right: 0px;
+    background-color: lightgray;
+    border-radius: 70px;
+}
+ .assis{
+    display: none;
+    text-align: right;
+    padding: 5px;
+    border-radius: 10px;
+    position: fixed;
+    height: 25px;
+    bottom: 100px;
+    right: 0px;
+    background-color: lightgray;
+   
+}
+.conversa:hover .assis{
+    display: block;
+
+}
+.text{
+    font-size: 25px;
+    display: flex;
+    justify-content: center;
+    margin: 25px;
+    font-family: Century Gothic;
+    color: #b96f00;
+    font-style: bold;
+}
+
+#card1{
+    background-image: url('../img/norte.png');
+}
+#card2{
+background-image: url('../img/gramado.png');
+}
+#card3{
+    background-image: url('../img/sp2.png');
+}
+
+#card4{
+    background-image: url('../img/lm.png');
+}
+#card5{
+    background-image: url('../img/brasilia.png');
+}
+a{
+    text-decoration: none;
+    color: white;
+}
+p{
+    font-size: 20px;
+    color: white;
+}

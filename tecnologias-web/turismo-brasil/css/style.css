@@ -1,0 +1,210 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+header{
+    grid-area: cabecalho;
+}
+main{
+    grid-area: conteudo;
+}
+footer{
+    grid-area: rodape;
+}
+body{
+    display: grid;
+    min-height: 100vh;
+    grid-template-columns: 300px 1fr ;
+    grid-template-rows: 256px  1fr 100px;
+
+    grid-template-areas: 
+        'cabecalho cabecalho'
+        'conteudo conteudo'
+        'rodape rodape';
+}
+.cabecalho{
+   height: 100%;
+   background-image: url('../img/br4.png');
+   display: flex;
+   align-items: center;
+    justify-content: space-between;
+}
+
+.menu ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.cabecalho .cabeca {
+    text-decoration: none;
+    color: white;
+    font-size: 1.3em;
+    padding: 10px 15px;
+}
+
+.menu a:hover {
+    background-color: #00bfff;
+    color: white;
+}
+.menu{
+    flex-grow: 10;
+    
+}
+.menu ul{
+    display: flex;
+    justify-content: center;
+    
+}
+.menu li{
+    margin: 0px 10px;
+}
+
+.cabecalho .botao {
+    border-radius: 100px;
+    padding: 10px 25px;
+    margin-right: 50px;
+    box-shadow: 5px 5px 5px black ;
+}
+.cabecalho .botao:active{
+    box-shadow: none
+}
+.destaque {
+    background-color:  #00bfff;
+    color: #fff;
+}
+
+#botao{
+    text-decoration: none;
+    color: white;
+    font-size: 1.3em;
+    padding: 10px 15px;
+}
+.titulo{
+    color: #fff;
+    font-size: 25px;
+    margin: 25px 25px 30px 40px;
+}
+.ipanem{
+    height: 700px;
+    width: 1300px;
+    background: url('../img/ipa2.jpg');
+}
+.ipa{
+   text-align: left;
+   max-width: 500px;
+   padding: 0px 80px 50px 50px;
+   line-height: 25px;
+   color: white;
+   font-size: 15px;
+   
+}
+.bras{
+    font-size: 42px;
+    font-family: cursive ;
+    padding: 15px 50px 50px 1100px;
+    color: rgb(12, 71, 160);
+    font-style: italic ;
+}
+#escolta{
+    position: fixed;
+    height: 70px;
+    bottom: 30px;
+    right: 0px;
+    background-color: lightgray;
+    border-radius: 70px;
+}
+.assis{
+    display: none;
+    text-align: right;
+    padding: 5px;
+    border-radius: 10px;
+    position: fixed;
+    height: 25px;
+    bottom: 100px;
+    right: 0px;
+    background-color: lightgray;
+   
+}
+.conversa:hover .assis{
+    display: block;
+
+}
+.icon{
+    display: flex;
+    justify-content: space-around;
+    margin: 25px 25px 25px 25px;
+
+}
+.barra {
+    width: 8px;
+   height: 200px;
+    background: #00bfff;
+    border-radius: 50px;
+}
+.rodape{
+   display: flex;
+  justify-content: center;
+}
+.li{
+    display: flex;
+  justify-content: center;
+  text-align: center;
+    background-color: #00bfff;
+}
+#legenda{
+    position: absolute;
+    left: 145px;
+    top: 1450px;
+    font-family: sans-serif;
+    color: #0b5ba5;
+    
+}
+#legenda2{
+    position: absolute;
+    left: 510px;
+    top: 1450px;
+    font-family: Century Gothic;
+    color: #0b5ba5;
+}
+#legenda3{
+    position: absolute;
+    right: 270px;
+    top: 1450px;
+    font-family: Century Gothic;
+    color: #0b5ba5;
+}
+#bot1{
+    border-radius: 70px;
+    padding: 10px 25px;
+    box-shadow: 5px 5px 5px black ;
+    background-color:  #00bfff;
+    position: absolute;
+    left: 180px;
+    top: 1500px;
+    font-size: 1.1em;
+}
+#bot2{
+    border-radius: 70px;
+    padding: 10px 25px;
+    box-shadow: 5px 5px 5px black ;
+    background-color:  #00bfff;
+    position: absolute;
+    left: 60px;
+    top: 50px;
+    font-size: 1.1em;
+}
+#bot3{
+    border-radius: 70px;
+    padding: 10px 25px;
+    box-shadow: 5px 5px 5px black ;
+    background-color:  #00bfff;
+    position: absolute;
+    right: 220px;
+    top: 1500px;
+    font-size: 1.1em;
+}
+a {
+    text-decoration: none;
+}
