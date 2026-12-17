@@ -35,3 +35,9 @@ O [catálogo de atividades](robotica/) reúne os códigos-fonte, a descrição d
 Projetos de HTML, CSS, JavaScript, JSON e PHP desenvolvidos durante o curso, incluindo o site acadêmico L&amp;I Turismos, exercícios introdutórios e um cadastro didático com banco de dados local.
 
 Consulte o [catálogo de Tecnologias Web](tecnologias-web/) para conhecer os projetos, os requisitos de execução e a compatibilidade com GitHub Pages.
+
+## Linguagem de Programação
+
+Programas de terminal em Python e C++ desenvolvidos nas disciplinas de Linguagem de Programação, cobrindo programação estruturada, coleções, funções, menus e orientação a objetos.
+
+Consulte o [catálogo de Linguagem de Programação](programacao/) para conhecer os projetos e as instruções de execução.
