@@ -11,10 +11,10 @@ HTML5, CSS3, JavaScript, JSON, PHP e MySQL/MariaDB. Os exemplos PHP foram prepar
 | Categoria | Conteúdo | Autoria | GitHub Pages |
 | --- | --- | --- | --- |
 | [L&I Turismos](turismo-brasil/) | Site acadêmico de turismo pelo Brasil, com apresentação, pacotes, região Sudeste e contato demonstrativo. | Lucas Mendes e Izabelly Ferreira | Sim, exceto por conteúdo externo sujeito a disponibilidade |
-| [Atividades HTML e CSS](atividades-html-css/) | Animação com transições e formulário de inscrição. | Autoria não indicada nos arquivos originais; formulário proveniente do conjunto de Lucas Mendes e Otávio Augusto. | Sim |
+| [Atividades HTML e CSS](atividades-html-css/) | Animação com transições e formulário de inscrição. | Autoria não indicada nos arquivos originais; formulário proveniente do conjunto de Lucas Mendes e Otávio Goulart. | Sim |
 | [Atividades JSON](atividades-json/) | Leitura assíncrona de um catálogo fictício de séries. | Lucas Mendes e Giselle Domingos | Sim |
-| [Atividades PHP](atividades-php/) | Exercícios de fatorial, número primo, classes de carro e produto. | Lucas Mendes e Otávio Augusto | Não |
-| [Cadastro de clientes e produtos](cadastro-clientes-produtos/) | Cadastro e listagem didáticos com PHP e MySQL/MariaDB local. | Lucas Mendes e Otávio Augusto | Não |
+| [Atividades PHP](atividades-php/) | Exercícios de fatorial, número primo, classes de carro e produto. | Lucas Mendes e Otávio Goulart | Não |
+| [Cadastro de clientes e produtos](cadastro-clientes-produtos/) | Cadastro e listagem didáticos com PHP e MySQL/MariaDB local. | Lucas Mendes e Otávio Goulart | Não |
 
 Os exercícios pequenos são descritos somente neste catálogo. Os projetos completos possuem documentação própria: [L&I Turismos](turismo-brasil/README.md), [atividade JSON](atividades-json/README.md) e [cadastro de clientes e produtos](cadastro-clientes-produtos/README.md).
 

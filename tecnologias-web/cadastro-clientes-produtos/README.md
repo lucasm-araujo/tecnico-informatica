@@ -1,6 +1,6 @@
 # Cadastro de clientes e produtos
 
-Projeto didático de Lucas Mendes e Otávio Augusto para cadastrar e listar clientes e produtos. A revisão preserva o fluxo e a identidade visual simples do trabalho original, com melhorias de segurança e organização.
+Projeto didático de Lucas Mendes e Otávio Goulart para cadastrar e listar clientes e produtos. A revisão preserva o fluxo e a identidade visual simples do trabalho original, com melhorias de segurança e organização.
 
 ## Funcionalidades
 
