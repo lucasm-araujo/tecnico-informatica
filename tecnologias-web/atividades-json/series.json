@@ -1,0 +1,42 @@
+[
+  {
+    "nome": "Riverdale",
+    "numeroTemporadas": "7 temporadas",
+    "emissora": "CW",
+    "anoLancamento": 2017,
+    "sinopse": "Uma versão subversiva de Archie, Betty, Veronica e seus amigos explora o surrealismo da vida em uma pequena cidade.",
+    "atoresPrincipais": ["Lili Reinhart", "Camila Mendes", "Cole Sprouse", "KJ Apa"]
+  },
+  {
+    "nome": "Grey's Anatomy",
+    "numeroTemporadas": "20 temporadas",
+    "emissora": "ABC",
+    "anoLancamento": 2005,
+    "sinopse": "A série acompanha um grupo de jovens médicos em um hospital de Seattle.",
+    "atoresPrincipais": ["Ellen Pompeo", "Justin Chambers", "Sandra Oh", "Katherine Heigl"]
+  },
+  {
+    "nome": "Eu Nunca...",
+    "numeroTemporadas": "4 temporadas",
+    "emissora": "Netflix",
+    "anoLancamento": 2020,
+    "sinopse": "Devi não é uma adolescente muito popular, mas está decidida a mudar isso.",
+    "atoresPrincipais": ["Maitreyi Ramakrishnan", "Jaren Lewison", "Darren Barnet", "Richa Moorjani"]
+  },
+  {
+    "nome": "XO, Kitty",
+    "numeroTemporadas": "1 temporada",
+    "emissora": "Netflix",
+    "anoLancamento": 2023,
+    "sinopse": "Kitty faz intercâmbio na Coreia e decide permanecer na escola para viver a experiência.",
+    "atoresPrincipais": ["Anna Cathcart", "Choi Min-young", "Gia Kim"]
+  },
+  {
+    "nome": "La Casa de Papel",
+    "numeroTemporadas": "5 temporadas",
+    "emissora": "Netflix",
+    "anoLancamento": 2017,
+    "sinopse": "Oito ladrões se trancam com reféns na Casa da Moeda da Espanha.",
+    "atoresPrincipais": ["Úrsula Corberó", "Pedro Alonso", "Miguel Herrán", "Alba Flores", "Álvaro Morte"]
+  }
+]

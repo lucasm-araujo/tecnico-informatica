@@ -1,0 +1,159 @@
+    /* Formulário demonstrativo: não há envio de dados. */
+    *{
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+
+    }
+    header{
+        grid-area: cabecalho;
+        display: flex;
+        background-color: rgb(245, 241, 234);
+        backdrop-filter: blur(5px);
+    
+    }
+    main{
+        grid-area: conteudo;
+      
+    }
+    footer{
+        grid-area: rodape;
+        background-color: rgb(245, 241, 234);
+      
+    }
+    .nav{
+        grid-area: navegacao;
+    }
+    body{
+        display: grid;
+        min-height: 100vh;
+        grid-template-columns: 1fr;
+        grid-template-rows: 8vh 1fr 5vh;
+
+        grid-template-areas: 
+            'cabecalho cabecalho'
+            ' navegacao conteudo'
+            'rodape rodape ';
+            background-image: url('../img/wp4202090.jpg');
+      
+    }
+
+    .container {
+        position: relative;
+        margin: 10vw 10vw 5vw 10vw;
+        width: 900px;
+        height: 400px; 
+        backdrop-filter: blur(3.4px);
+       border: solid 2px white;
+       padding: 10px;
+       border-radius: 15px;
+       background-color: transparent;
+      
+   
+     }
+     .tit{
+         font-size: 3.8vh;
+         margin:10px;
+        position: relative;
+        left: 5px;
+        top: 5px;
+
+     }
+     .tex{
+        font-size: 2.9vw;
+
+       
+     }
+     form{
+         display: flex;
+         flex-direction: column;
+        
+         
+     }
+    .for{
+        width: 100%;
+        margin: 15px 0;
+    }
+    .field label{
+    padding-left: 10px;
+    display: block;
+    width: 100%;
+    }
+    input[type=text],input[type=email],textarea{
+    width: 100%;
+    padding-left: 10px;
+    height: 30px;
+    line-height: 30px;
+    border-radius: 15px;
+    border: 1px solid #ccc;
+    outline: none;
+}
+textarea{
+    line-height: 20px;
+    padding: 10px;
+    height: 90px;
+    resize: none;
+}
+#enviar {
+    background-color: #ccc;
+    font-size: 1vw;
+    height: 30px;
+    border: none;
+    outline: 0;
+    cursor: pointer;
+    width: 100px;
+    margin: 0 auto;
+    text-align: center;
+    border-radius: 15px;
+}
+.cab{
+    font-size: 2.6vh;
+    padding: 10px 15px;
+}
+a{
+    text-decoration: none;
+    color: black;
+}
+
+.menu ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    position: relative;
+    top: 18px;
+    left: 850px;
+}
+.menu a:hover {
+    background-color: rgb(190, 185, 175);
+    color: white;
+}
+.rodape{
+    display: flex;
+   justify-content: center;
+   padding: 3px ;
+ }
+ #escolta{
+    position: fixed;
+    height: 70px;
+    bottom: 30px;
+    right: 0px;
+    background-color: lightgray;
+    border-radius: 70px;
+}
+.assis{
+    display: none;
+    text-align: right;
+    padding: 5px;
+    border-radius: 10px;
+    position: fixed;
+    height: 25px;
+    bottom: 100px;
+    right: 0px;
+    background-color: lightgray;
+   
+}
+.conversa:hover .assis{
+    display: block;
+
+}
