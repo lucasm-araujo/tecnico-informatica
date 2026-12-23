@@ -1,15 +1,8 @@
-"""Simulação procedural de vendas de uma confeitaria."""
-
-PRODUTOS = {
-    "Frios": {1: ("Presunto", 19.90), 2: ("Mussarela", 32.90), 3: ("Salame", 34.99), 4: ("Requeijão", 8.00), 5: ("Iogurte", 1.95)},
-    "Padaria": {1: ("Pão francês", 0.75), 2: ("Pão de queijo", 3.90), 3: ("Bolo", 9.00), 4: ("Rosca", 11.00), 5: ("Broa", 8.99)},
-    "Açougue": {1: ("Coxa e sobrecoxa", 18.99), 2: ("Picanha", 43.90), 3: ("Linguiça", 12.49), 4: ("Contrafilé", 29.00), 5: ("Pernil", 25.99)},
-    "Bebidas": {1: ("Refrigerante de cola", 8.00), 2: ("Refrigerante de guaraná", 6.50), 3: ("Refrigerante de laranja", 5.99), 4: ("Água", 1.20), 5: ("Cerveja sem álcool", 3.75)},
-}
+﻿"""Versão final original do caixa da Confeitaria da Esquina."""
 
 
 def ler_inteiro(mensagem):
-    """Solicita um inteiro sem encerrar o programa em caso de erro."""
+    """Lê códigos e opções sem encerrar o programa em entradas inválidas."""
     while True:
         try:
             return int(input(mensagem))
@@ -17,75 +10,507 @@ def ler_inteiro(mensagem):
             print("Digite um número inteiro válido.")
 
 
-def realizar_compra(totais, quantidades):
-    setores = list(PRODUTOS)
-    for indice, setor in enumerate(setores, start=1):
-        print(f"{indice} - {setor}")
-    codigo_setor = ler_inteiro("Setor: ")
-    if codigo_setor not in range(1, len(setores) + 1):
-        print("Setor inválido.")
-        return
-
-    setor = setores[codigo_setor - 1]
-    for codigo, (nome, preco) in PRODUTOS[setor].items():
-        print(f"{codigo} - {nome}: R$ {preco:.2f}")
-    print("0 - Encerrar compra neste setor")
-
-    while True:
-        codigo = ler_inteiro("Código do produto: ")
-        if codigo == 0:
-            break
-        if codigo not in PRODUTOS[setor]:
-            print("Produto inválido.")
-            continue
-        nome, preco = PRODUTOS[setor][codigo]
-        totais[setor] += preco
-        quantidades[setor] += 1
-        print(f"{nome} adicionado.")
+def menu():
+    print("=" * 60)
+    print("\tBem-Vindo(a) a confeitaria da Esquina")
+    print("=" * 60)
+    print("\t\tMenu de opções")
+    print("=" * 60)
+    print("Compra          - 1")
+    print("Saldo por setor - 2")
+    print("Saldo Total     - 3")
+    print("Pagamento       - 4")
+    print("OBS: Pagamento finaliza o programa")
+    print("=" * 60)
 
 
-def exibir_saldos(totais, quantidades):
-    for setor in PRODUTOS:
-        print(f"{setor}: R$ {totais[setor]:.2f} ({quantidades[setor]} itens)")
+tot = 0
+tot = float(tot)
+vendafrios = 0
+vendafrios = float(vendafrios)
+valorvendafrios = 0
+valorvendafrios = float(valorvendafrios)
+vendapad = 0
+vendapad = float(vendapad)
+valorvendapad = 0
+valorvendapad = float(valorvendapad)
+vendaaco = 0
+vendaaco = float(vendaaco)
+valorvendaaco = 0
+valorvendaaco = float(valorvendaaco)
+vendabeb = 0
+vendabeb = float(vendabeb)
+valorvendabeb = 0
+valorvendabeb = float(valorvendabeb)
+maior = tot
+toto = 0
+toto = float(toto)
 
 
-def finalizar_pagamento(total, quantidade):
-    print("1 - À vista/PIX: 5% de desconto")
-    print("2 - Crédito: 2% de acréscimo")
-    forma = ler_inteiro("Forma de pagamento: ")
-    if forma == 1:
-        valor_final, descricao = total * 0.95, "à vista"
-    elif forma == 2:
-        valor_final, descricao = total * 1.02, "no crédito"
-    else:
-        print("Forma inválida; pagamento não concluído.")
-        return False
-    print("\n=== Nota fiscal ===")
-    print(f"Pagamento {descricao}: R$ {valor_final:.2f}")
-    print(f"Quantidade de itens: {quantidade}")
-    return True
+menu()
 
+opcao = ler_inteiro("Por Favor digite sua opção:")
 
-def main():
-    totais = {setor: 0.0 for setor in PRODUTOS}
-    quantidades = {setor: 0 for setor in PRODUTOS}
-    while True:
-        print("\n=== Confeitaria da Esquina ===")
-        print("1 - Compra\n2 - Saldo por setor\n3 - Saldo total\n4 - Pagamento e saída")
-        opcao = ler_inteiro("Opção: ")
-        if opcao == 1:
-            realizar_compra(totais, quantidades)
-        elif opcao == 2:
-            exibir_saldos(totais, quantidades)
-        elif opcao == 3:
-            print(f"Saldo total: R$ {sum(totais.values()):.2f}")
-        elif opcao == 4:
-            if finalizar_pagamento(sum(totais.values()), sum(quantidades.values())):
-                print("Até a próxima!")
-                break
-        else:
-            print("Opção inválida.")
+match opcao:
+    case 1:
+        print("=" * 60)
+        print("Selecione seu setor para compra:")
+        print("Frios     - 1")
+        print("Padaria   - 2")
+        print("Açogue    - 3")
+        print("Bebidas   - 4")
+        print("=" * 60)
+        op2 = ler_inteiro("Digite o codigo do setor:")
 
+        match op2:
+            case 1:
+                print("Bem vindo aos Frios!")
+                print("=" * 60)
+                print("Produtos:  Cod:  Preço:")
+                print("Presunto    1    R$19,90Kg")
+                print("Mussarela   2    R$32,90Kg")
+                print("Salame      3    R$34,99Kg")
+                print("Requeijão   4    R$8,00und")
+                print("Danone      5    R$1,95und")
+                print("=" * 60)
+                print("\t\tPara Cancelar Digite 0")
+                print("Para qualquer codigo diferente, o item não sera contabilizado!")
+                print("=" * 60)
+                cod = 1
+                compra = 0
+                cont = 0
 
-if __name__ == "__main__":
-    main()
+                while cod != 0:
+                    prod = 0
+                    cod = ler_inteiro("Digite o Cod do produto:")
+                    if cod == 1:
+                        compra = float(compra)
+                        compra = compra + 19.90
+                        cont = cont + 1
+                    elif cod == 2:
+                        compra = float(compra)
+                        compra = compra + 32.90
+                        cont = cont + 1
+                    elif cod == 3:
+                        compra = float(compra)
+                        compra = compra + 34.99
+                        cont = cont + 1
+                    elif cod == 4:
+                        compra = float(compra)
+                        compra = compra + 8
+                        cont = cont + 1
+                    elif cod == 5:
+                        compra = float(compra)
+                        compra = compra + 1.95
+                        cont = cont + 1
+
+                valorvendafrios = compra
+                vendafrios = cont
+                tot = tot + compra
+            case 2:
+                print("Bem vindo a Padaria!")
+                print("=" * 60)
+                print("Produtos:   Cod:  Preço:")
+                print("Pão          1    R$0,93unid")
+                print("Biscoito     2    R$3,90Kg")
+                print("Bolo:cenoura 3    R$9,00unid")
+                print("Bolo:fuba    4    R$11,00und")
+                print("Rosca        5    R$8,99und")
+                print("=" * 60)
+                print("\t\tPara Cancelar Digite 0")
+                print("Para qualquer codigo diferente, o item não sera contabilizado!")
+                print("=" * 60)
+                cod = 1
+                compra = 0
+                cont = 0
+
+                while cod != 0:
+                    prod = 0
+                    cod = ler_inteiro("Digite o Cod do produto:")
+                    if cod == 1:
+                        compra = float(compra)
+                        compra = compra + 0.93
+                        cont = cont + 1
+                    elif cod == 2:
+                        compra = float(compra)
+                        compra = compra + 3.90
+                        cont = cont + 1
+                    elif cod == 3:
+                        compra = float(compra)
+                        compra = compra + 9
+                        cont = cont + 1
+                    elif cod == 4:
+                        compra = float(compra)
+                        compra = compra + 11
+                        cont = cont + 1
+                    elif cod == 5:
+                        compra = float(compra)
+                        compra = compra + 8.99
+                        cont = cont + 1
+
+                valorvendapad = compra
+                vendapad = cont
+                tot = tot + compra
+
+            case 3:
+                print("Bem vindo a Açogue!")
+                print("=" * 60)
+                print("Produtos:        Cod:  Preço:")
+                print("Coxa sobre coxa  1    R$18,99Kg")
+                print("Picanha          2    R$43,90Kg")
+                print("Linguiça porco   3    R$12,49Kg")
+                print("Contra filé      4    R$29,00Kg")
+                print("Pernil           5    R$25,99Kg")
+                print("=" * 60)
+                print("\t\tPara Cancelar Digite 0")
+                print("Para qualquer codigo diferente, o item não sera contabilizado!")
+                print("=" * 60)
+                cod = 1
+                compra = 0
+                cont = 0
+
+                while cod != 0:
+                    prod = 0
+                    cod = ler_inteiro("Digite o Cod do produto:")
+                    if cod == 1:
+                        compra = float(compra)
+                        compra = compra + 18.99
+                        cont = cont + 1
+                    elif cod == 2:
+                        compra = float(compra)
+                        compra = compra + 43.90
+                        cont = cont + 1
+                    elif cod == 3:
+                        compra = float(compra)
+                        compra = compra + 12.49
+                        cont = cont + 1
+                    elif cod == 4:
+                        compra = float(compra)
+                        compra = compra + 29.00
+                        cont = cont + 1
+                    elif cod == 5:
+                        compra = float(compra)
+                        compra = compra + 25.99
+                        cont = cont + 1
+
+                valorvendaaco = compra
+                vendaaco = cont
+                tot = tot + compra
+
+            case 4:
+                print("Bem vindo as Bebidas!")
+                print("=" * 60)
+                print("Produtos:  Cod:  Preço:")
+                print("Coca Cola   1    R$8.00und")
+                print("Guarana     2    R$6.50und")
+                print("Fanta       3    R$5.99und")
+                print("Agua        4    R$1.20und")
+                print("Cerveja     5    R$3.75und")
+                print("=" * 60)
+                print("\t\tPara Cancelar Digite 0")
+                print("Para qualquer codigo diferente, o item não sera contabilizado!")
+                print("=" * 60)
+                cod = 1
+                compra = 0
+                cont = 0
+
+                while cod != 0:
+                    prod = 0
+                    cod = ler_inteiro("Digite o Cod do produto:")
+                    if cod == 1:
+                        compra = float(compra)
+                        compra = compra + 8.00
+                        cont = cont + 1
+                    elif cod == 2:
+                        compra = float(compra)
+                        compra = compra + 6.50
+                        cont = cont + 1
+                    elif cod == 3:
+                        compra = float(compra)
+                        compra = compra + 5.99
+                        cont = cont + 1
+                    elif cod == 4:
+                        compra = float(compra)
+                        compra = compra + 1.20
+                        cont = cont + 1
+                    elif cod == 5:
+                        compra = float(compra)
+                        compra = compra + 3.75
+                        cont = cont + 1
+
+                valorvendabeb = compra
+                vendabeb = cont
+                tot = tot + compra
+
+            case _:
+                print("Setor Inválido!")
+
+    case 2:
+        print("O saldo do setor Frios é:  R$0,00")
+        print("O saldo do setor Padaria é:R$0,00")
+        print("O saldo do setor Açougue é:R$0,00")
+        print("O saldo do setor Bebidas é:R$0,00")
+    case 3:
+        if tot > maior:
+            maior = tot
+
+        toto = toto + tot
+        print("O saldo em Caixa da empresa é: R${:.2f}".format(toto))
+        print("A maior venda foi:R${:.2f}".format(maior))
+    case 4:
+        print("=" * 60)
+        print("\t\tNota Fiscal")
+        print("-" * 60)
+        print("\tVocê Gastou R$0,00 em nossa padaria")
+        print("                                   ")
+        print("\tGasto total: R$0,00")
+        print("=" * 60)
+
+menu()
+opcao3 = ler_inteiro("Por Favor digite sua opção:")
+while opcao3 != 4:
+    match opcao3:
+        case 1:
+            print("=" * 60)
+            print("Selecione seu setor para compra:")
+            print("=" * 60)
+            print("Frios     - 1")
+            print("Padaria   - 2")
+            print("Açogue    - 3")
+            print("Bebidas   - 4")
+            print("=" * 60)
+            op4 = ler_inteiro("Digite o codigo do setor:")
+            match op4:
+                case 1:
+                    print("Bem vindo aos Frios!")
+                    print("=" * 60)
+                    print("Produtos:  Cod:  Preço:")
+                    print("Presunto    1    R$19,90Kg")
+                    print("Mussarela   2    R$32,90Kg")
+                    print("Salame      3    R$34,99Kg")
+                    print("Requeijão   4    R$8,00und")
+                    print("Danone      5    R$1,95und")
+                    print("=" * 60)
+                    print("\t\tPara Cancelar Digite 0")
+                    print("Para qualquer codigo diferente, o item não sera contabilizado!")
+                    print("=" * 60)
+                    cod = 1
+                    compra = 0
+                    cont = 0
+
+                    while cod != 0:
+                        prod = 0
+                        cod = ler_inteiro("Digite o Cod do produto:")
+                        if cod == 1:
+                            compra = float(compra)
+                            compra = compra + 19.90
+                            cont = cont + 1
+                        elif cod == 2:
+                            compra = float(compra)
+                            compra = compra + 32.90
+                            cont = cont + 1
+                        elif cod == 3:
+                            compra = float(compra)
+                            compra = compra + 34.99
+                            cont = cont + 1
+                        elif cod == 4:
+                            compra = float(compra)
+                            compra = compra + 8
+                            cont = cont + 1
+                        elif cod == 5:
+                            compra = float(compra)
+                            compra = compra + 1.95
+                            cont = cont + 1
+
+                    valorvendafrios = compra
+                    vendafrios = cont
+                    tot = tot + compra
+                case 2:
+                    print("Bem vindo a Padaria!")
+                    print("=" * 60)
+                    print("Produtos:   Cod:  Preço:")
+                    print("Pão          1    R$0,93unid")
+                    print("Biscoito     2    R$3,90Kg")
+                    print("Bolo:cenoura 3    R$9,00unid")
+                    print("Bolo:fuba    4    R$11,00und")
+                    print("Rosca        5    R$8,99und")
+                    print("=" * 60)
+                    print("\t\tPara Cancelar Digite 0")
+                    print("Para qualquer codigo diferente, o item não sera contabilizado!")
+                    print("=" * 60)
+                    cod = 1
+                    compra = 0
+                    cont = 0
+
+                    while cod != 0:
+                        prod = 0
+                        cod = ler_inteiro("Digite o Cod do produto:")
+                        if cod == 1:
+                            compra = float(compra)
+                            compra = compra + 0.93
+                            cont = cont + 1
+                        elif cod == 2:
+                            compra = float(compra)
+                            compra = compra + 3.90
+                            cont = cont + 1
+                        elif cod == 3:
+                            compra = float(compra)
+                            compra = compra + 9
+                            cont = cont + 1
+                        elif cod == 4:
+                            compra = float(compra)
+                            compra = compra + 11
+                            cont = cont + 1
+                        elif cod == 5:
+                            compra = float(compra)
+                            compra = compra + 8.99
+                            cont = cont + 1
+
+                    valorvendapad = compra
+                    vendapad = cont
+                    tot = tot + compra
+
+                case 3:
+                    print("Bem vindo a Açogue!")
+                    print("=" * 60)
+                    print("Produtos:        Cod:  Preço:")
+                    print("Coxa sobre coxa  1    R$18,99Kg")
+                    print("Picanha          2    R$43,90Kg")
+                    print("Linguiça porco   3    R$12,49Kg")
+                    print("Contra filé      4    R$29,00Kg")
+                    print("Pernil           5    R$25,99Kg")
+                    print("=" * 60)
+                    print("\t\tPara Cancelar Digite 0")
+                    print("Para qualquer codigo diferente, o item não sera contabilizado!")
+                    print("=" * 60)
+                    cod = 1
+                    compra = 0
+                    cont = 0
+
+                    while cod != 0:
+                        prod = 0
+                        cod = ler_inteiro("Digite o Cod do produto:")
+                        if cod == 1:
+                            compra = float(compra)
+                            compra = compra + 18.99
+                            cont = cont + 1
+                        elif cod == 2:
+                            compra = float(compra)
+                            compra = compra + 43.90
+                            cont = cont + 1
+                        elif cod == 3:
+                            compra = float(compra)
+                            compra = compra + 12.49
+                            cont = cont + 1
+                        elif cod == 4:
+                            compra = float(compra)
+                            compra = compra + 29.00
+                            cont = cont + 1
+                        elif cod == 5:
+                            compra = float(compra)
+                            compra = compra + 25.99
+                            cont = cont + 1
+
+                    valorvendaaco = compra
+                    vendaaco = cont
+                    tot = tot + compra
+
+                case 4:
+                    print("Bem vindo as Bebidas!")
+                    print("=" * 60)
+                    print("Produtos:  Cod:  Preço:")
+                    print("Coca Cola   1    R$8.00und")
+                    print("Guarana     2    R$6.50und")
+                    print("Fanta       3    R$5.99und")
+                    print("Agua        4    R$1.20und")
+                    print("Cerveja     5    R$3.75und")
+                    print("=" * 60)
+                    print("\t\tPara Cancelar Digite 0")
+                    print("Para qualquer codigo diferente, o item não sera contabilizado!")
+                    print("=" * 60)
+                    cod = 1
+                    compra = 0
+                    cont = 0
+
+                    while cod != 0:
+                        prod = 0
+                        cod = ler_inteiro("Digite o Cod do produto:")
+                        if cod == 1:
+                            compra = float(compra)
+                            compra = compra + 8.00
+                            cont = cont + 1
+                        elif cod == 2:
+                            compra = float(compra)
+                            compra = compra + 6.50
+                            cont = cont + 1
+                        elif cod == 3:
+                            compra = float(compra)
+                            compra = compra + 5.99
+                            cont = cont + 1
+                        elif cod == 4:
+                            compra = float(compra)
+                            compra = compra + 1.20
+                            cont = cont + 1
+                        elif cod == 5:
+                            compra = float(compra)
+                            compra = compra + 3.75
+                            cont = cont + 1
+
+                    valorvendabeb = compra
+                    vendabeb = cont
+                    tot = tot + compra
+
+                case _:
+                    print("Setor Inválido!")
+        case 2:
+            print("O saldo do setor frios é:  R$ {:.2f}".format(valorvendafrios))
+            print("Foram Vendidos:", vendafrios, "produtos")
+
+            print("O saldo do setor Padaria é:R$ {:.2f}".format(valorvendapad))
+            print("Foram Vendidos:", vendapad, "produtos")
+
+            print("O saldo do setor Açougue é:R$ {:.2f}".format(valorvendaaco))
+            print("Foram Vendidos:", vendaaco, "produtos")
+
+            print("O saldo do setor Bebidas é:R$ {:.2f}".format(valorvendabeb))
+            print("Foram Vendidos:", vendabeb, "produtos")
+        case 3:
+            if tot > maior:
+                maior = tot
+
+            toto = toto + tot
+            print("O saldo em Caixa da empresa é: R${:.2f}".format(toto))
+            print("A maior venda foi:R${:.2f}".format(maior))
+
+    menu()
+    opcao3 = ler_inteiro("Por Favor digite sua opção:")
+totp = vendafrios + vendapad + vendaaco + vendabeb
+vista = tot - (tot * 0.05)
+cred = tot + (tot * 0.02)
+
+print("=" * 60)
+print("Selecione seu meio de pagamento")
+print("A vista/PIX -5%  - 1")
+print("Credito =2%  - 2")
+print("=" * 60)
+opcao4 = ler_inteiro("Por Favor digite sua opção de pagamento:")
+match opcao4:
+    case 1:
+        print("=" * 60)
+        print("\t\tNota Fiscal")
+        print("-" * 60)
+        print("\tGasto total a vista: R${:.2f}".format(vista))
+        print("Você comprou", totp, "produtos")
+        print("=" * 60)
+        print("\t\tATÉ A PRÓXIMA :)")
+        print("=" * 60)
+
+    case 2:
+        print("=" * 60)
+        print("\t\tNota Fiscal")
+        print("-" * 60)
+        print("\tGasto total no credito: R${:.2f}".format(cred))
+        print("Você comprou", totp, "produtos")
+        print("=" * 60)
+        print("\t\tATÉ A PRÓXIMA :)")
+        print("=" * 60)

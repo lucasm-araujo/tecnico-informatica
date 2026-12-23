@@ -38,6 +38,6 @@ Consulte o [catálogo de Tecnologias Web](tecnologias-web/) para conhecer os pro
 
 ## Linguagem de Programação
 
-Programas de terminal em Python e C++ desenvolvidos nas disciplinas de Linguagem de Programação, cobrindo programação estruturada, coleções, funções, menus e orientação a objetos.
+Programas de terminal em Python e C++ desenvolvidos nas disciplinas de Linguagem de Programação, cobrindo programação estruturada, coleções, funções, menus e validação de entradas.
 
 Consulte o [catálogo de Linguagem de Programação](programacao/) para conhecer os projetos e as instruções de execução.

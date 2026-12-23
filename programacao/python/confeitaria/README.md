@@ -1,10 +1,16 @@
 # Confeitaria da Esquina
 
-Simulação procedural de caixa desenvolvida por Lucas Mendes e Otávio Goulart. Permite escolher produtos de quatro setores, consultar totais e finalizar o pagamento à vista ou no crédito.
+Simulação procedural de caixa para compras nos setores de frios, padaria, açougue e bebidas.
+
+## Objetivo e funcionalidades
+
+Praticar menus, condições, repetições e cálculos por meio da seleção de produtos, consulta de vendas por setor, saldo total e pagamento à vista ou no crédito.
+
+## Tecnologias e conceitos
+
+Python 3.10 ou superior, usando programação estruturada, variáveis acumuladoras, `match`, laços e validação de entradas numéricas.
 
 ## Execução
-
-Requer Python 3.10 ou superior e não possui dependências externas:
 
 ```console
 python -I main.py
@@ -13,11 +19,12 @@ python -I main.py
 Exemplo resumido:
 
 ```text
-Opção: 1
-Setor: 1
-Código do produto: 1
-Código do produto: 0
-Opção: 4
-Forma de pagamento: 1
-Pagamento à vista: R$ 18.90
+Por Favor digite sua opção: 1
+Digite o código do setor: 1
+Digite o código do produto: 1
+Digite o código do produto: 0
 ```
+
+## Créditos
+
+Lucas Mendes e Otávio Goulart, conforme os nomes do arquivo original.

@@ -1,0 +1,15 @@
+# Caches e ambientes Python
+__pycache__/
+*.py[cod]
+.venv/
+
+# Artefatos de compilação C/C++
+*.exe
+*.o
+*.obj
+bin/
+obj/
+
+# Ferramentas e arquivos temporários da curadoria
+.tmp-*/
+*.tmp
